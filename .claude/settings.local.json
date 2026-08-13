@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.oneclickdrive.com)",
+      "Bash(flutter gen-l10n)",
+      "Bash(flutter pub run intl_utils:generate)",
+      "Bash(ls \"C:/Users/w/Downloads/\"*.jks \"C:/Users/w/Downloads/\"*.keystore)",
+      "Bash(flutter pub add in_app_update)",
+      "Bash(flutter pub remove in_app_update)",
+      "Bash(flutter pub add in_app_update:4.2.3)",
+      "Bash(flutter pub get)",
+      "Bash(flutter analyze lib/features/home/screens/damarota_page_screens/trade_screens/trade_zone_screens/motor_zone/cubit/motor_zone_cubit.dart lib/features/home/screens/damarota_page_screens/trade_screens/trade_zone_screens/motor_zone.dart)",
+      "Bash(rm -rf \"e:\\\\damarota-flutter-ios\")",
+      "Bash(mkdir -p \"e:\\\\damarota-flutter-ios\")",
+      "Bash(ls -d */)",
+      "Bash(while read d)",
+      "Bash(do cp -r \"$d\" \"e:\\\\damarota-flutter-ios/$d\")",
+      "Bash(cp *.yaml *.json *.p8 *.sh)",
+      "Bash(find e:/damarota-flutter-main-main/damarota-flutter-main-main/lib/features/filtering_sorting -type f -name *.dart)",
+      "Bash(flutter build:*)",
+      "Bash(xargs grep:*)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\w\\Downloads"
+    ]
+  }
+}

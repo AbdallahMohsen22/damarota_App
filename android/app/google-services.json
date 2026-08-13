@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "138573936439",
+    "project_id": "damarota-b0238",
+    "storage_bucket": "damarota-b0238.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:138573936439:android:c63e90322ef632de3accb2",
+        "android_client_info": {
+          "package_name": "com.elsaleh.damarota_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxNlt1rZnxu0U1GBUAl-dULxI9-Kq2KwM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

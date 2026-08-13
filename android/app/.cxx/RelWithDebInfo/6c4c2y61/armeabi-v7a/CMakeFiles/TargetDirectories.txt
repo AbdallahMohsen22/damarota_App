@@ -1,0 +1,2 @@
+C:/development/Damarota-main/Damarota-main/android/app/.cxx/RelWithDebInfo/6c4c2y61/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/development/Damarota-main/Damarota-main/android/app/.cxx/RelWithDebInfo/6c4c2y61/armeabi-v7a/CMakeFiles/rebuild_cache.dir

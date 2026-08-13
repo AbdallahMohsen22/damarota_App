@@ -1,0 +1,2 @@
+C:/development/Damarota-main/Damarota-main/android/app/.cxx/Debug/1e17282o/x86/CMakeFiles/edit_cache.dir
+C:/development/Damarota-main/Damarota-main/android/app/.cxx/Debug/1e17282o/x86/CMakeFiles/rebuild_cache.dir

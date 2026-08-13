@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(keytool -list -v -keystore \"e:\\\\damarota-flutter-main-main\\\\damarota-flutter-main-main\\\\android\\\\app\\\\upload-keystore.jks\" -alias upload -storepass \"Damarota@123\")"
+    ]
+  }
+}

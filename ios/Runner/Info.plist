@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- ═══════════════════════════════════════════ -->
+    <!--            BUNDLE IDENTIFICATION            -->
+    <!-- ═══════════════════════════════════════════ -->
+    <key>CADisableMinimumFrameDurationOnPhone</key>
+    <true/>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>$(DEVELOPMENT_LANGUAGE)</string>
+    <key>CFBundleDisplayName</key>
+    <string>Damarota</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>damarota_new</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>$(FLUTTER_BUILD_NAME)</string>
+    <key>CFBundleSignature</key>
+    <string>????</string>
+    <key>CFBundleVersion</key>
+    <string>$(FLUTTER_BUILD_NUMBER)</string>
+    <key>CFBundleAllowMixedLocalizations</key>
+    <true/>
+    <key>LSRequiresIPhoneOS</key>
+    <true/>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--               FACEBOOK / META               -->
+    <!-- ═══════════════════════════════════════════ -->
+    <key>FacebookAppID</key>
+    <string>1147595998426444</string>
+    <key>FacebookClientToken</key>
+    <string>ad9261483cb493291afa05bae933fe4f</string>
+    <key>FacebookDisplayName</key>
+    <string>Damarota</string>
+    <key>FacebookAutoLogAppEventsEnabled</key>
+    <false/>
+    <key>FacebookAdvertiserIDCollectionEnabled</key>
+    <false/>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--        iOS PERMISSION DESCRIPTIONS          -->
+    <!--  Required by plugins; missing keys crash    -->
+    <!-- ═══════════════════════════════════════════ -->
+
+    <!-- Camera — used by image_picker, image_cropper -->
+    <key>NSCameraUsageDescription</key>
+    <string>This permission allows you to take photos and videos for advertisements, update your profile picture, and share your vehicle content with others.</string>
+
+    <!-- Photo Library — used by image_picker, image_gallery_saver_plus, permission_handler -->
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>We use the photo library so you can select photos and videos for your vehicle ads and update your profile picture from files stored on your device.</string>
+
+    <!-- Photo Library Add — used by image_gallery_saver_plus -->
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>This permission allows you to save advertisement photos, videos, and updates to your device photo library for later use or sharing.</string>
+
+    <!-- Microphone — used by record, speech_to_text, audioplayers -->
+    <key>NSMicrophoneUsageDescription</key>
+    <string>The microphone is used to record voice search commands and voice notes, converting them to text to make searching and interaction easier.</string>
+
+    <!-- Speech Recognition — used by speech_to_text -->
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>We use speech recognition to convert voice search commands into text within the app to facilitate searching for vehicles and advertisements.</string>
+
+    <!-- Location When In Use — used by location, geolocator, permission_handler -->
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>We use your location while using the app to display ads near you and make it easier to add your geographical location to new ads and posts.</string>
+
+    <!-- Location Always + When In Use — required by location plugin for iOS 11+ -->
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>We use your location to display ads near you and facilitate adding your geographical location to new ads and posts.</string>
+
+    <!-- Location Always — required by location plugin / geolocator for background mode -->
+    <key>NSLocationAlwaysUsageDescription</key>
+    <string>We use your location to display ads near you and facilitate adding your location to posts, even when the app is in the background.</string>
+
+    <!-- User Notifications — used by flutter_local_notifications, firebase_messaging -->
+    <key>NSUserNotificationUsageDescription</key>
+    <string>We send notifications to inform you about new offers, updates on your ads, messages from followers, and important alerts related to your account.</string>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--           URL SCHEMES (DEEP LINKS)          -->
+    <!-- ═══════════════════════════════════════════ -->
+    <key>CFBundleURLTypes</key>
+    <array>
+        <!-- App custom scheme: damarota:// and Facebook SDK scheme -->
+        <dict>
+            <key>CFBundleTypeRole</key>
+            <string>Editor</string>
+            <key>CFBundleURLName</key>
+            <string>com.elsaleh.damarota_new</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>damarota</string>
+                <string>fb1147595998426444</string>
+            </array>
+        </dict>
+    </array>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--            QUERIED URL SCHEMES              -->
+    <!-- Required by facebook_app_events SDK         -->
+    <!-- ═══════════════════════════════════════════ -->
+    <key>LSApplicationQueriesSchemes</key>
+    <array>
+        <string>fbapi</string>
+        <string>fb-messenger-share-api</string>
+        <string>fbauth2</string>
+        <string>fbshareextension</string>
+    </array>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--           BACKGROUND EXECUTION              -->
+    <!-- ═══════════════════════════════════════════ -->
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>fetch</string>
+        <string>remote-notification</string>
+        <string>audio</string>
+    </array>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--              UI CONFIGURATION               -->
+    <!-- ═══════════════════════════════════════════ -->
+    <key>UIApplicationSupportsIndirectInputEvents</key>
+    <true/>
+    <key>UILaunchStoryboardName</key>
+    <string>LaunchScreen</string>
+    <key>UIMainStoryboardFile</key>
+    <string>Main</string>
+    <key>UIRequiresFullScreen</key>
+    <true/>
+    <key>UIStatusBarHidden</key>
+    <false/>
+    <key>UIStatusBarStyle</key>
+    <string>UIStatusBarStyleDefault</string>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+    </array>
+    <key>UIViewControllerBasedStatusBarAppearance</key>
+    <false/>
+</dict>
+</plist>
